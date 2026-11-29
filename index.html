@@ -1,11 +1,83 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Descubra achadinhos e produtos selecionados na vitrine independente de afiliados Radar F5 Shop.">
+    <meta name="theme-color" content="#0c0b10">
+    <title>Achadinhos Amazon | Radar F5 Shop</title>
+    <link rel="stylesheet" href="assets/styles.css" defer>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
-<body>
-    <h1>Vitrine Amazon em construção !!</h1>
+
+<body><a class="skip" href="#produtos">Pular para produtos</a>
+    <header class="topbar">
+        <div class="container nav"><a class="brand" href="./"
+                aria-label="Radar F5 Shop, página inicial desta vitrine"><img class="brand-logo"
+                    src="assets/logo-shop.webp" alt="" width="54" height="42"><span>Radar F5
+                    <strong>Shop</strong><small>Vitrine de achadinhos</small></span></a><a class="back"
+                href="https://radarf5.com.br/">← Voltar ao Radar F5</a></div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div><span class="eyebrow">VITRINE INDEPENDENTE DE AFILIADOS</span>
+                    <h1>Vitrine Amazon<img class="marketplace-title-icon" src="assets/marketplace-icon.svg" alt=""
+                            aria-hidden="true" width="46" height="46"></h1>
+                    <p>Explore produtos selecionados para o seu dia a dia. Gostou de algo? Confira a oferta diretamente
+                        na Amazon.</p><a class="hero-link" href="#produtos">Explorar produtos ↓</a>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="art-card art-one"><svg class="art-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="7" y="20" width="34" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3.4"/><rect x="5" y="15" width="38" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M24 15v27" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M24 15c-7-1-12-3-12-8 0-4 5-6 9-2 2 2 3 6 3 10Zm0 0c7-1 12-3 12-8 0-4-5-6-9-2-2 2-3 6-3 10Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg><small>Descubra</small></div>
+                    <div class="art-card art-two"><svg class="art-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="21" cy="21" r="13" fill="none" stroke="currentColor" stroke-width="4"/><path d="m31 31 11 11" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg><small>Explore</small></div>
+                    <div class="art-circle">OFERTAS<br> & ACHADINHOS</div>
+                </div>
+            </div>
+        </section>
+        <section class="catalog container" id="produtos">
+            <div class="section-head">
+                <div><span class="section-kicker">SELEÇÃO RADAR F5</span>
+                    <h2>Explore por categoria</h2>
+                    <p>Encontre ideias e produtos interessantes sem sair navegando por dezenas de páginas.</p>
+                </div><span class="count" id="count" aria-live="polite"></span>
+            </div>
+            <div class="filters" id="filters" role="group" aria-label="Filtrar produtos por categoria"></div>
+            <div class="grid" id="grid" aria-live="polite"></div>
+            <div class="empty" id="empty" hidden>
+                <div class="empty-icon">✦</div>
+                <h3>Novidades a caminho!</h3>
+                <p>Estamos preparando nossa seleção de achadinhos. Volte em breve para descobrir os produtos.</p><a
+                    href="https://radarf5.com.br/">Conhecer outras vitrines ↗</a>
+            </div>
+        </section>
+        <section class="notice-band">
+            <div class="container notice-inner"><span aria-hidden="true">ⓘ</span>
+                <p>Os preços não são exibidos nesta vitrine. Consulte o valor
+                    atualizado, a disponibilidade e as condições de compra diretamente na plataforma parceira.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-top">
+            <div>
+                <div class="footer-title">Radar F5 Shop <span>✦</span></div>
+                <p>Uma seleção independente para você descobrir produtos e conferir ofertas nos marketplaces.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Informações</h3><a href="legal/privacidade.html">Política de Privacidade</a><a
+                    href="legal/termos.html">Termos de Uso</a><a href="legal/cookies.html">Política de Cookies</a><a
+                    href="https://radarf5.com.br/">Página principal ↗</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p><strong>Transparência:</strong> Como associado da Amazon, eu ganho com compras qualificadas.</p>
+            <p>© <span id="year"></span> Radar F5 Shop. Vitrine independente, não oficial da Amazon.</p>
+        </div>
+    </footer>
+    <script src="assets/products.js"></script>
+    <script src="assets/app.js"></script>
 </body>
+
 </html>
