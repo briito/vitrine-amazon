@@ -1,1 +1,1 @@
-# vitrine-amazon
+# Vitrine Amazon
