@@ -41,9 +41,9 @@ h1 .marketplace-title-icon {
 
 /* Cores de TESTE do marketplace (2026-12-07): botão "Ver oferta" e categoria
    selecionada usam a cor do marketplace; o texto usa a cor de contraste. */
-:root{--marketplace-accent:#ffffff;--marketplace-accent-text:#1c1c24}
-.hero-link{background:var(--marketplace-accent);color:var(--marketplace-accent-text);box-shadow:0 8px 24px #ffffff33}
-.hero-link:hover{background:#e9e9e9;color:var(--marketplace-accent-text);filter:none}
+:root{--marketplace-accent:#ff9900;--marketplace-accent-text:#fff}
+.hero-link{background:var(--marketplace-accent);color:var(--marketplace-accent-text);box-shadow:0 8px 24px #ff990033}
+.hero-link:hover{background:#ffad33;color:var(--marketplace-accent-text);filter:none}
 .art-circle{background:var(--marketplace-accent);color:var(--marketplace-accent-text);box-shadow:30px 35px 0 #262632}
 .art-card{color:var(--marketplace-accent)}
 .filter[aria-pressed="true"]{background:var(--marketplace-accent);color:var(--marketplace-accent-text);border-color:var(--marketplace-accent)}
@@ -62,7 +62,7 @@ h1 .marketplace-title-icon {
 /* Botão "Ver oferta": cor do marketplace, texto e seta na cor de contraste,
    seta branca grossa em SVG, texto 15px. */
 .cta{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--marketplace-accent);color:var(--marketplace-accent-text);font-size:15px}
-.cta:hover{background:#e9e9e9;filter:none}
+.cta:hover{background:#ffad33;filter:none}
 .cta .cta-arrow{color:var(--marketplace-accent-text);display:inline-flex;line-height:1;transform:translateY(-1px)}
 .cta .cta-arrow svg{width:22px;height:22px;display:block}
 .card-body .cta{margin-top:auto}
